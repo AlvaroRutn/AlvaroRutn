@@ -7,15 +7,15 @@
 </td>
 
   
-### Sobre mí
-Estudiante avanzado de **Ingeniería en Sistemas**, con interés en **Ciencia de Datos, Simulación y Desarrollo Web**.  
+### 👨‍💻 Sobre mí
+**Analista de Sistemas de Información** y estudiante avanzado de **Ingeniería en Sistemas**, con interés en **Ciencia de Datos, Automatización con IA y Desarrollo Web/Mobile**.  
 Me gusta crear aplicaciones que resuelvan problemas de la vida cotidiana y trabajar en proyectos colaborativos.
 
 
 
 ## 🔧 Tecnologías
-En mi día a día trabajo con las siguientes herramientas
-### Desarrollo 
+En mi día a día trabajo con las siguientes herramientas:
+### Frontend/Mobile y Backend 
 ![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -26,13 +26,18 @@ En mi día a día trabajo con las siguientes herramientas
 ![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![](https://img.shields.io/badge/Kivy-CCCCCC?style=for-the-badge&logo=kivy&logoColor=black)
+![](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white)
+![](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![](https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white)
 
-### Librerias de Python para modelado
+### Librerias de Python para modelado y Machine Learning
 ![](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
 ![](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 
 ### Bases de Datos y Entornos de desarrollo
 ![](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
@@ -71,7 +76,7 @@ En mi día a día trabajo con las siguientes herramientas
   `Tech:` **n8n** | **Inteligencia Artificial**
 
 * **[Bot de Telegram para Gestión de Calendario]**  
-  Bot asistente que permite agendar, modificar y recibir recordatorios de eventos en el calendario directamente desde Telegram.  
+  Bot asistente que permite agendar, modificar y recibir recordatorios de eventos en el calendario directamente desde Telegram utilizando texto o voz.  
   `Tech:` **n8n** | **Telegram API**
 
 * **[Automatización de WhatsApp]**  
