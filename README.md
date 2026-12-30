@@ -1,20 +1,52 @@
 
-<td width="55%" valign="center">
-
 <!-- Título con máquina de escribir -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&background=FFFFFF03&width=435&lines=%C2%A1Hola!+Soy+Alvaro+.+.+.)](https://git.io/typing-svg)
 
 </td>
 
+**Desarrollador de software, automatización con IA y Machine Learning**
   
 ### 👨‍💻 Sobre mí
-**Analista de Sistemas de Información** y estudiante avanzado de **Ingeniería en Sistemas**, con interés en **Ciencia de Datos, Automatización con IA y Desarrollo Web/Mobile**.  
-Me gusta crear aplicaciones que resuelvan problemas de la vida cotidiana y trabajar en proyectos colaborativos.
+**Analista de Sistemas de Información** y estudiante avanzado de **Ingeniería en Sistemas (UTN FRRO)**.
 
+Desde 2025 desarrollo software a medida para clientes en Rosario.
 
+[Portfolio](https://portfolioalvarorozas.vercel.app/) · [LinkedIn](https://linkedin.com/in/alvaro-uriel-rozas) 
+
+## Proyectos destacados
+
+Más detalle en la sección *Proyectos* de [mi portfolio](https://portfolioalvarorozas.vercel.app/).
+
+### Huella: detector de texto IA vs. humano (español)
+Clasifica un texto e indica con qué seguridad fue escrito por IA o por una persona. 
+
+Comparé Regresión Logística, XGBoost, LightGBM y BETO; el mejor fue BETO.
+
+`Python`,`FastAPI`, `Docker`, `Colab Notebook`,  `BETO Transformer` 
+
+### Gestión de Estudio Jurídico
+Sistema web de gestión de casos jurídicos de diferentes clientes centralizado en un solo lugar.
+
+`Next.js` `React` `Supabase` 
+
+### Bot de calendario para Telegram
+Agendá y modificá eventos por texto o voz.
+
+`n8n` `Telegram API`, `Gemini API`·
+
+### MiPlato.IA
+Estima el valor nutricional de un plato a partir de una foto.
+
+`Python`, `Flask`, `Gemini API`, `JavaScript` 
+
+## Otros proyectos
+- **Gestión de stock:** inventario, control, ventas y compras (Flask, SQLite)
+- **Gestión de cursos:** Cursos e inscripciones y certificados en PDF (Angular, Node.js, Express, MySQL)
+- **RODO F5:** gestión de turnos para fútbol 5 (Angular, Node.js, Express, MySQL)
+- **Noticias diarias:** resúmenes por email con IA (n8n, Gemini API)
+- **Envíos de WhatsApp:** mensajes programados (Kivy, PyWhatKit)
 
 ## 🔧 Tecnologías
-En mi día a día trabajo con las siguientes herramientas:
 ### Frontend/Mobile y Backend 
 ![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -29,6 +61,9 @@ En mi día a día trabajo con las siguientes herramientas:
 ![](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white)
 ![](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![](https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white)
+![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Librerias de Python para modelado y Machine Learning
 ![](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -38,49 +73,12 @@ En mi día a día trabajo con las siguientes herramientas:
 ![](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ### Bases de Datos y Entornos de desarrollo
 ![](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
 ![](https://img.shields.io/badge/SQLite-074D5B?style=for-the-badge&logo=sqlite&logoColor=white)
 ![](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![](https://img.shields.io/badge/WSL-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-
-### Proyectos realizados hasta la fecha
-
-### 🖥️ Sistemas y Aplicaciones Web
-* **[Sistema de Gestión de Stock]**  
-  Aplicación de escritorio para la gestión de inventario, productos, ventas, compras y control de movimientos.  
-  `Tech:` **Python (Flask)** | **SQLite**
-
-* **[Página de Gestión de Cursos]**  
-  Plataforma educativa con inscripción en línea, panel de administración docente y generación automática de certificados en PDF.  
-  `Tech:` **Angular**
-
-* **[Gestión de Estudio Jurídico]**  
-  Sistema web integral para el seguimiento de casos legales, clientes y administración de expedientes.  
-  `Tech:` **Next.js** | **React** | **Supabase**
-
-* **[MiPlato.IA]**  
-  Aplicación de control nutricional que utiliza visión por computadora e IA para analizar imágenes de platillos y calcular su valor nutricional.  
-  `Tech:` **Inteligencia Artificial**
-
- * **[RODO F5]**  
-  Plataforma web para la gestión de turnos de un complejo de Fútbol 5.  
-  `Tech:` **Angular**
-
----
-
-### 🤖 Automatización e IA
-* **[Noticias Diarias vía Email]**  
-  Workflow automatizado que analiza e integra noticias e información financiera mediante IA para enviar resúmenes por correo.  
-  `Tech:` **n8n** | **Inteligencia Artificial**
-
-* **[Bot de Telegram para Gestión de Calendario]**  
-  Bot asistente que permite agendar, modificar y recibir recordatorios de eventos en el calendario directamente desde Telegram utilizando texto o voz.  
-  `Tech:` **n8n** | **Telegram API**
-
-* **[Automatización de WhatsApp]**  
-  Herramienta de escritorio para la programación y envío automatizado de mensajes en WhatsApp Web.  
-  `Tech:` **Python (Kivy)** | **PyWhatKit**
-## Link a portfolio
-[https://portafolioalvaro.vercel.app/#me](https://portfolioalvarorozas.vercel.app/)
+![](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
